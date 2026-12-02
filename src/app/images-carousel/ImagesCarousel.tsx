@@ -1,6 +1,5 @@
 "use client";
 
-// @ts-expect-error: side-effect CSS import without type declarations
 import "./ImagesCarousel.css";
 
 import { useEffect, useState } from "react";
